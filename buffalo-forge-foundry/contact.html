@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Buffalo Forge &amp; Foundry</title>
+<meta name="description" content="Get in touch with Buffalo Forge & Foundry in Georgetown, KY — request a project, ask about classes, or donate to help us build the maker-space.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <img src="images/logo-white.png" onerror="this.onerror=null;this.src='https://images.squarespace-cdn.com/content/v1/652ae479b308d0332e0dc1da/7293ebb8-ebf8-40de-9689-ccabd4807438/BuffaloForgeFoundry-LOGO-V1-WHITE.png?format=1500w'" alt="Buffalo Forge &amp; Foundry logo">
+      Buffalo Forge &amp; Foundry
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </nav>
+</header>
+
+<main id="page">
+
+  <section class="page-hero" style="padding-bottom: 1rem;">
+    <div class="hero-bg" style="background-image:url('images/hero-landing.jpg'), url('https://images.squarespace-cdn.com/content/v1/652ae479b308d0332e0dc1da/d27c48a8-0cfd-4506-9d27-20d69996d47d/landing-page-test-image.jpg');"></div>
+    <div class="hero-scrim"></div>
+    <div class="container hero-content">
+      <div class="eyebrow">Let's Build Something</div>
+      <h1 style="font-size:clamp(2.2rem,6vw,3.6rem);">Get In Touch</h1>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="reveal">
+          <h2 style="font-size:1.6rem;">Start a Project or Ask a Question</h2>
+          <div class="pour-divider"></div>
+          <form id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required autocomplete="name">
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required autocomplete="email">
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone (optional)</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel">
+            </div>
+            <div class="form-field">
+              <label for="interest">I'm interested in…</label>
+              <select id="interest" name="interest" required>
+                <option value="">Select one</option>
+                <option value="project">Requesting a project</option>
+                <option value="classes">Classes / teaching</option>
+                <option value="volunteer">Volunteering</option>
+                <option value="donate">Donating</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-note mt-3">This form is a working UI — connect it to your email or CRM to start receiving submissions.</p>
+            <div class="form-success" id="form-success" role="status">
+              <strong>Thanks — we got it.</strong> We'll be in touch soon.
+            </div>
+          </form>
+        </div>
+
+        <div class="reveal">
+          <div class="info-block">
+            <span class="eyebrow">Location</span>
+            <h4>Georgetown, Kentucky</h4>
+            <p>On-site location TBD<br>Georgetown, KY 40324</p>
+          </div>
+          <div class="info-block">
+            <span class="eyebrow">Hours</span>
+            <h4>Daily</h4>
+            <p>6:30am — 7pm</p>
+          </div>
+          <div class="info-block">
+            <span class="eyebrow">Direct Contact</span>
+            <h4>Reach Blake</h4>
+            <p><a class="pour-link" href="mailto:blake.gittings@buffaloforgefoundry.com">blake.gittings@buffaloforgefoundry.com</a><br>(859) 801-3027</p>
+          </div>
+          <div class="info-block">
+            <span class="eyebrow">Follow Along</span>
+            <h4>Socials</h4>
+            <div class="social-row">
+              <a href="https://www.instagram.com/bufforgefoundry/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+              <a href="https://twitter.com/BufFORGEFoundry" target="_blank" rel="noopener" aria-label="Twitter">X</a>
+              <a href="https://www.facebook.com/profile.php?id=61552278857061" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="callout">
+    <div class="container text-center">
+      <div class="eyebrow reveal">Support The Herd</div>
+      <h2 class="reveal">Donate to the Buffalo Forge</h2>
+      <p class="reveal mx-auto">Your support helps bring furnaces, forges, and free classes online for local artists and students.</p>
+      <a href="#contact-form" class="btn btn-primary reveal">Donate</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="images/logo-white.png" onerror="this.onerror=null;this.src='https://images.squarespace-cdn.com/content/v1/652ae479b308d0332e0dc1da/30baebe3-ad4d-4139-bda8-5f0188cf2634/BuffaloForgeFoundry-LOGO-V2-WHITE.png?format=1500w'" alt="Buffalo Forge & Foundry logo" style="height:44px;width:auto;margin-bottom:1rem;">
+        <p style="max-width:32ch;">A non-profit maker-space for artists, sculptors, and students in Georgetown, Kentucky.</p>
+        <div class="social-row">
+          <a href="https://www.instagram.com/bufforgefoundry/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+          <a href="https://twitter.com/BufFORGEFoundry" target="_blank" rel="noopener" aria-label="Twitter">X</a>
+          <a href="https://www.facebook.com/profile.php?id=61552278857061" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+      <div>
+        <h4>Location</h4>
+        <p>On-site location TBD<br>Georgetown, KY 40324</p>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <p>Daily<br>6:30am — 7pm</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a class="pour-link" href="mailto:blake.gittings@buffaloforgefoundry.com">blake.gittings@buffaloforgefoundry.com</a><br>(859) 801-3027</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Buffalo Forge &amp; Foundry. All rights reserved.</span>
+      <span>Site design inspired by Ally Elizabeth Design</span>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="js/main.js"></script>
+</body>
+</html>
